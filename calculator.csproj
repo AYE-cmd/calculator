@@ -46,6 +46,11 @@
     <Reference Include="System.Xml" />
   </ItemGroup>
   <ItemGroup>
+    <Compile Include="CalculationLog.cs" />
+    <Compile Include="CalculatorCore.cs" />
+    <Compile Include="ExpressionParser.cs" />
+    <Compile Include="IOperation.cs" />
+    <Compile Include="ScientificFunctions.cs" />
     <Compile Include="Form1.cs">
       <SubType>Form</SubType>
     </Compile>
